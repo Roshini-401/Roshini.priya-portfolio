@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Vasavi | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <img src="images/profile.jpg" alt="Profile Photo" class="profile-pic">
+    <h1>Vasavi</h1>
+    <p>B.Tech ECE Student | Software Development Enthusiast</p>
+</header>
+
+<section>
+    <h2>Objective</h2>
+    <p>
+        Ambitious, competitive, and self-driven engineer with an unwavering passion for
+        software development. Seeking opportunities to contribute to innovative software
+        solutions and drive technological advancements.
+    </p>
+</section>
+
+<section>
+    <h2>Education Qualification</h2>
+    <ul>
+        <li>
+            <strong>B.Tech (ECE)</strong><br>
+            Ramachandra College of Engineering, Eluru, Andhra Pradesh<br>
+            CGPA: 7.64 (Up to 3-2)<br>
+            2022 – Present
+        </li>
+        <li>
+            <strong>Intermediate (MPC)</strong><br>
+            Sri Chaitanya Junior College, Eluru, Andhra Pradesh<br>
+            Percentage: 95%
+        </li>
+    </ul>
+</section>
+
+<section>
+    <h2>Skills</h2>
+    <ul>
+        <li><strong>Technical Skills:</strong> Python, C, Java, HTML, CSS</li>
+        <li><strong>Transferable Skills:</strong> Communication Skills</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Projects</h2>
+    <ul>
+        <li>
+            <strong>Alcohol Detection System using MQ-3 Sensor and Arduino Nano</strong><br>
+            Utilized MQ-3 sensor with embedded systems to detect alcohol levels efficiently.<br>
+            Duration: 1 Week
+        </li>
+        <li>
+            <strong>Motion Controlled Light using IR Sensor and Arduino</strong><br>
+            Designed a system that toggles a light ON/OFF using an IR sensor, relay module,
+            and Arduino Nano when motion is detected.
+        </li>
+    </ul>
+</section>
+
+<section>
+    <h2>Workshops</h2>
+    <ul>
+        <li>
+            PCB Design & Fabrication Workshop (2 Days)<br>
+            Learned problem-solving techniques to design efficient and reliable circuit boards.
+        </li>
+        <li>
+            Machine Learning using Python Workshop (2 Days)<br>
+            Gained basic understanding of machine learning concepts and algorithms.
+        </li>
+    </ul>
+</section>
+
+<section>
+    <h2>Internship</h2>
+    <p>
+        <strong>BHEL – CNC Systems (1 Month)</strong><br>
+        Learned how CNC systems function as the brain of machine tools, controlling movement
+        and operation with precision.
+    </p>
+</section>
+
+<section>
+    <h2>Certifications</h2>
+    <ul>
+        <li>Java – Institute</li>
+        <li>C – Institute</li>
+        <li>Java Programming – Simplilearn</li>
+        <li>HTML – Simplilearn</li>
+        <li>CSS – Simplilearn</li>
+        <li>JavaScript for Beginners – Simplilearn</li>
+        <li>Certified System Administrator – ServiceNow</li>
+        <li>Certified Application Developer – ServiceNow</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Personal Details</h2>
+    <ul>
+        <li><strong>Date of Birth:</strong> 04-01-2005</li>
+        <li><strong>Blood Group:</strong> B+</li>
+        <li><strong>Languages Known:</strong> English, Telugu, Tamil</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Contact</h2>
+    <p><strong>Mobile:</strong> 8106110894</p>
+    <p><strong>Email:</strong> roshinimedepalli415@gmail.com</p>
+    <p><strong>LinkedIn:</strong> 
+        <a href="https://www.linkedin.com/in/roshini-priya-912380259" target="_blank">
+            linkedin.com/in/roshini-priya
+        </a>
+    </p>
+    <p><strong>GitHub:</strong> 
+        <a href="https://github.com/Roshini-401" target="_blank">
+            github.com/Roshini-401
+        </a>
+    </p>
+</section>
+
+<footer>
+    <p>© 2025 Vasavi | Portfolio</p>
+</footer>
+
+</body> 
+</html>
